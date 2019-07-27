@@ -1,0 +1,1 @@
+El código fuente de este repositorio implementa una APIRest de Django para la aplicación UPlanner que recibe peticiones por medio de HTTP usando CORSHeaders y diferentes partes del framework ```django-rest``` para la composición de las vistas, del mismo modo se usaron métodos de autenticación soportados por la librería ```django-auth-token```.
